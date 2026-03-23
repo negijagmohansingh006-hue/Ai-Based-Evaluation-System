@@ -1,0 +1,98 @@
+[
+  {
+    "label": "Q1",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "Q1. (PCA Numerical) Given the following dataset: X Y 1 2 2 4 3 6 4 8 Perform Principal Component Analysis (PCA) and:",
+    "subquestions": []
+  },
+  {
+    "label": "1",
+    "page": 1,
+    "type": "NUMERICAL",
+    "reason": "keyword: 'Find'",
+    "text_preview": "1. Find the mean-centered data",
+    "subquestions": []
+  },
+  {
+    "label": "2",
+    "page": 1,
+    "type": "NUMERICAL",
+    "reason": "keyword: 'Compute'",
+    "text_preview": "2. Compute the covariance matrix",
+    "subquestions": []
+  },
+  {
+    "label": "3",
+    "page": 1,
+    "type": "NUMERICAL",
+    "reason": "keyword: 'Calculate'",
+    "text_preview": "3. Calculate the eigenvalues and eigenvectors",
+    "subquestions": []
+  },
+  {
+    "label": "4",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "4. Identify the first principal component (PC1) ",
+    "subquestions": []
+  },
+  {
+    "label": "Q2",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "Q2. What is Principal Component Analysis (PCA)? Explain its purpose and where it is used. ",
+    "subquestions": []
+  },
+  {
+    "label": "Q3",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "Q3. What are principal components in PCA? How are they related to eigenvalues and eigenvectors? ",
+    "subquestions": []
+  },
+  {
+    "label": "Q4",
+    "page": 1,
+    "type": "NUMERICAL",
+    "reason": "keyword: 'Find'",
+    "text_preview": "Q4. Perform Singular Value Decomposition (SVD) of the matrix: A=[3045]A = \\begin{bmatrix} 3 & 0 \\\\ 4 & 5 \\end{bmatrix}A=[34 05 ] Find:",
+    "subquestions": []
+  },
+  {
+    "label": "1",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "1. ATAA^T AATA",
+    "subquestions": []
+  },
+  {
+    "label": "2",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "2. Eigenvalues of ATAA^T AATA",
+    "subquestions": []
+  },
+  {
+    "label": "3",
+    "page": 1,
+    "type": "THEORETICAL",
+    "reason": "",
+    "text_preview": "3. Singular values",
+    "subquestions": []
+  },
+  {
+    "label": "4",
+    "page": 1,
+    "type": "NUMERICAL",
+    "reason": "math: 'Σ'",
+    "text_preview": "4. Matrices U,Σ,VTU, \\Sigma, V^TU,Σ,VT     ",
+    "subquestions": []
+  }
+]
